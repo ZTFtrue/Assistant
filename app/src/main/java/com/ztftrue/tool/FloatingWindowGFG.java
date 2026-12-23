@@ -266,7 +266,7 @@ public class FloatingWindowGFG extends AccessibilityService implements Lifecycle
                     return false;
                 }
                 if (Math.abs(e1.getX() - e2.getX()) > 100 && Math.abs(e1.getY() - e2.getY()) < 300) {
-                    performGlobalAction(GLOBAL_ACTION_BACK);
+//                    performGlobalAction(GLOBAL_ACTION_BACK);
                     // Back
 //                    Completable.fromAction(() -> SystemUtils.startCommand("input keyevent 4"))
 //                            .subscribeOn(Schedulers.single()).subscribe();
@@ -305,9 +305,9 @@ public class FloatingWindowGFG extends AccessibilityService implements Lifecycle
                     });
 
                 } else if (Math.abs(e1.getX() - e2.getX()) < 200 && e1.getY() - e2.getY() > 300) {
-                    performGlobalAction(GLOBAL_ACTION_HOME);
-                    Completable.fromAction(() -> SystemUtils.startCommand("input keyevent 3"))
-                            .subscribeOn(Schedulers.single()).subscribe();
+//                    performGlobalAction(GLOBAL_ACTION_HOME);
+//                    Completable.fromAction(() -> SystemUtils.startCommand("input keyevent 3"))
+//                            .subscribeOn(Schedulers.single()).subscribe();
                 }
                 return true;
             }
